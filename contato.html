@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="curriculo.html">Currículo</a>
+        <a href="github.html">GitHub</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="contato.html" class="active">Contato</a>
+    </nav>
+
+    <h1>Contato</h1>
+
+    <section>
+        <h2>Entre em Contato</h2>
+        <p>Preencha o formulário abaixo para que eu possa entrar em contato e enviar uma proposta personalizada para seu projeto.</p>
+
+        <form>
+
+            <label><strong>Nome Completo:</strong></label>
+            <input type="text" placeholder="Seu nome completo" required>
+
+            <label><strong>Telefone:</strong></label>
+            <input type="tel" placeholder="(XX) XXXXX-XXXX" required>
+
+            <label><strong>Email:</strong></label>
+            <input type="email" placeholder="seu.email@exemplo.com" required>
+
+            <label><strong>Data de Contato Preferida:</strong></label>
+            <input type="date" required>
+
+            <label><strong>Tipo de Cliente:</strong></label>
+            <select required>
+                <option value="">Selecione uma opção</option>
+                <option>Pessoa Física</option>
+                <option>Pessoa Jurídica (Empresa)</option>
+            </select>
+
+            <label><strong>Melhor Horário para Contato:</strong></label>
+            <input type="time" required>
+
+            <label><strong>Tipo de Serviço Desejado:</strong></label>
+            <select required>
+                <option value="">Selecione um serviço</option>
+                <option>Site Estático (HTML + CSS)</option>
+                <option>Site Dinâmico</option>
+                <option>Site Avançado</option>
+            </select>
+
+            <label><strong>Serviços Adicionais Desejados:</strong></label>
+            <div style="margin-bottom: 10px;">
+                <label><input type="checkbox"> Hospedagem</label>
+                <label><input type="checkbox"> Domínio</label>
+                <label><input type="checkbox"> Manutenção Mensal</label>
+                <label><input type="checkbox"> SEO</label>
+            </div>
+
+            <label><strong>Como você me conheceu?</strong></label>
+            <div style="margin-bottom: 10px;">
+                <label><input type="radio" name="conhecimento"> Indicação</label>
+                <label><input type="radio" name="conhecimento"> Internet</label>
+                <label><input type="radio" name="conhecimento"> Redes Sociais</label>
+                <label><input type="radio" name="conhecimento"> Outro</label>
+            </div>
+
+            <label><strong>Descrição do Projeto:</strong></label>
+            <textarea placeholder="Descreva brevemente o que você precisa..." required></textarea>
+
+            <label><input type="checkbox" required> Concordo em receber contato para proposta</label>
+
+            <button type="submit">Enviar Solicitação</button>
+
+        </form>
+    </section>
+
+</body>
+
+</html>
